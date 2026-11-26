@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F8C8DC">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F8C8DC'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='38' font-style='italic' font-weight='700' text-anchor='middle' fill='%233D3035'%3ED%3C/text%3E%3C/svg%3E">
+  <title>Portofolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('has-js');</script>
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-bar">
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+        <span class="nav-pill" aria-hidden="true"></span>
+        <ul class="nav-menu">
+          <li><a class="nav-item is-active" href="#home" data-section="home" aria-current="location">Home</a></li>
+          <li><a class="nav-item" href="#about" data-section="about">About</a></li>
+          <li><a class="nav-item" href="#skills" data-section="skills">Skills</a></li>
+          <li><a class="nav-item" href="#projects" data-section="projects">Projects</a></li>
+          <li><a class="nav-item" href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <div class="glow glow--top" aria-hidden="true"></div>
+      <div class="glow glow--bottom" aria-hidden="true"></div>
+      <div class="glow glow--mid" aria-hidden="true"></div>
+      <span class="star star--left" aria-hidden="true">✦</span>
+      <span class="star star--right" aria-hidden="true">✦</span>
+
+      <div class="hero-wrap wrap">
+        <div class="hero-layout">
+          <div class="hero-bio" data-reveal data-delay="100">
+            <p class="hero-summary">
+              Mahasiswa Sistem Informasi Universitas Pamulang yang terbiasa mengelola dokumen, merancang materi visual, dan mengerjakan proyek digital bersama tim secara rapi dan terarah.
+            </p>
+            <a href="#about" class="hero-more">
+              <span>Read More</span>
+              <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="hero-portrait" data-reveal data-delay="180">
+            <div class="portrait-frame">
+              <div class="portrait-circle" aria-hidden="true"></div>
+              <img
+                src="orangcantik.png"
+                class="portrait-img"
+                width="960"
+                height="1280"
+              >
+            </div>
+          </div>
+
+          <div class="hero-name" data-reveal data-delay="260">
+            <div class="name-stack">
+              <h1 class="display-name" id="hero-name">
+                <span class="display-line">DIVIA</span>
+                <span class="display-line">PUTRI</span>
+              </h1>
+              <p class="display-name1">SIMANJUNTAK</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--about" id="about" aria-labelledby="about-heading">
+      <div class="wrap">
+        <div class="about-intro" data-reveal>
+          <span class="kicker">Tentang Saya</span>
+          <h2 class="about-heading" id="about-heading">
+            Terbiasa bekerja rapi, dari pengolahan data hingga <em>desain dan proyek digital.</em>
+          </h2>
+        </div>
+
+        <div class="about-bento">
+          <div class="bento-card bento-profile" data-reveal data-delay="60">
+            <div class="bento-top">
+              <h3 class="profile-title">Ringkasan</h3>
+            </div>
+            <ul class="profile-list">
+              <li>
+                <span class="profile-key">Status</span>
+                <span class="profile-val">Mahasiswa S1 Sistem Informasi</span>
+              </li>
+              <li>
+                <span class="profile-key">Kampus</span>
+                <span class="profile-val">Universitas Pamulang</span>
+              </li>
+              <li>
+                <span class="profile-key">Domisili</span>
+                <span class="profile-val">Tangerang Selatan, Indonesia</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bento-right" data-reveal data-delay="120">
+            <div class="bento-card bento-story">
+              <p class="lead-text">
+                Saya Divia Putri Simanjuntak, mahasiswa S1 Sistem Informasi di Universitas Pamulang. Dalam keseharian kuliah maupun kegiatan bersama teman, saya terbiasa mengerjakan kebutuhan administrasi, pengolahan data di spreadsheet, desain materi visual, hingga penyusunan halaman web sederhana.
+              </p>
+              <p class="lead-text">
+                Hasil kerja yang baik biasanya lahir dari komunikasi yang jelas, pembagian tugas yang teratur, dan ketelitian pada detail. Karena itu saya nyaman bekerja mandiri maupun berkolaborasi dalam tim agar setiap target bisa selesai tepat waktu.
+              </p>
+            </div>
+
+            <div class="focus-strip">
+              <div class="focus-card">
+                <div>
+                  <p class="focus-name">Administrasi &amp; HIMA</p>
+                  <p class="focus-sub">Proposal &amp; surat-menyurat</p>
+                </div>
+              </div>
+              <div class="focus-card">
+                <div>
+                  <p class="focus-name">Desain Visual</p>
+                  <p class="focus-sub">Canva &amp; Figma</p>
+                </div>
+              </div>
+              <div class="focus-card">
+                <div>
+                  <p class="focus-name">Digital &amp; Coding Dasar</p>
+                  <p class="focus-sub">Web &amp; program sederhana</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-block" data-reveal>
+          <div class="edu-head">
+            <span class="kicker">Latar Belakang</span>
+            <h3 class="edu-title">Riwayat Pendidikan</h3>
+          </div>
+
+          <div class="edu-grid">
+            <article class="edu-card edu-card--current">
+              <div class="edu-card-top">
+                <span class="edu-big-year">2024</span>
+                <span class="edu-pill edu-pill--active">Sekarang</span>
+              </div>
+              <h4 class="edu-degree">S1 Sistem Informasi</h4>
+              <p class="edu-school">Universitas Pamulang</p>
+              <p class="edu-note">Mempelajari dasar pemrograman sederhana seperti HTML, CSS, JavaScript, Dart, Java, dan C++, sekaligus aktif di organisasi HIMA untuk mengurus penyusunan proposal serta surat-menyurat kegiatan kampus.</p>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-big-year">2024</span>
+                <span class="edu-pill">Lulus</span>
+              </div>
+              <h4 class="edu-degree">Sekolah Menengah Atas (SMA)</h4>
+              <p class="edu-school">Pendidikan Menengah Atas</p>
+              <p class="edu-note">Menyelesaikan pendidikan tingkat SMA pada tahun 2024 dengan pembiasaan disiplin belajar, penyusunan tugas presentasi, dan kerja kelompok.</p>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-card-top">
+                <span class="edu-big-year">2021</span>
+                <span class="edu-pill">Lulus</span>
+              </div>
+              <h4 class="edu-degree">Sekolah Menengah Pertama (SMP)</h4>
+              <p class="edu-school">Pendidikan Menengah Pertama</p>
+              <p class="edu-note">Menyelesaikan pendidikan tingkat SMP pada tahun 2021 sebagai fondasi kemampuan akademik dan komunikasi dasar.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="skills" aria-labelledby="skills-heading">
+      <div class="wrap">
+        <div class="section-top section-top--split" data-reveal>
+          <div>
+            <span class="kicker">Keahlian &amp; Tools</span>
+            <h2 class="section-heading" id="skills-heading">Tools kerja &amp; <em>keahlian.</em></h2>
+            <p class="lead-text">Perangkat yang biasa saya gunakan untuk dokumen, desain, dan proyek digital, dilengkapi kemampuan kerja sama sehari-hari.</p>
+          </div>
+          <span class="section-badge"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> 12 Tools &amp; 6 Soft Skills</span>
+        </div>
+
+        <div class="skill-wheel" id="skills-stage" data-reveal aria-label="Daftar tools yang digunakan"></div>
+
+        <div class="work-skills" data-reveal data-delay="100">
+          <div class="work-skills-head">
+            <span class="kicker">Keahlian Kerja</span>
+            <h3 class="work-skills-title">Kemampuan Interpersonal &amp; Kerja Sehari-hari</h3>
+          </div>
+          <div class="skill-wheel" id="soft-skills-stage" aria-label="Daftar keahlian kerja"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <div class="section-top section-top--center" data-reveal>
+          <span class="kicker">Portofolio</span>
+          <h2 class="section-heading" id="projects-heading">Pilihan <em>karya.</em></h2>
+          <p class="lead-text">Beberapa hasil pekerjaan dan latihan mandiri di bidang administrasi, desain visual, serta pembuatan aplikasi sederhana.</p>
+        </div>
+
+        <div class="work-slider" id="work-slider" data-reveal>
+          <div class="work-track" id="work-track" aria-label="Koleksi karya interaktif">
+            <article class="work-card work-card--pink" data-index="0">
+              <div class="work-visual">
+                <span class="work-num">01</span>
+              </div>
+              <div class="work-body">
+                <h3 class="work-title">Website Portofolio Pribadi</h3>
+                <div class="work-tools" aria-label="Perangkat yang digunakan">
+                  <span class="tool-badge tool-badge--html" title="HTML"><i class="fa-brands fa-html5" aria-hidden="true"></i></span>
+                  <span class="tool-badge tool-badge--css" title="CSS"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></span>
+                  <span class="tool-badge tool-badge--js" title="JavaScript"><i class="fa-brands fa-js" aria-hidden="true"></i></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-card work-card--violet" data-index="1">
+              <div class="work-visual">
+                <span class="work-num">02</span>
+              </div>
+              <div class="work-body">
+                <h3 class="work-title">Rekap &amp; Laporan Administrasi</h3>
+                <div class="work-tools" aria-label="Perangkat yang digunakan">
+                  <span class="tool-badge tool-badge--excel" title="Microsoft Excel"><i class="fa-solid fa-file-excel" aria-hidden="true"></i></span>
+                  <span class="tool-badge tool-badge--word" title="Microsoft Word"><i class="fa-solid fa-file-word" aria-hidden="true"></i></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-card work-card--pastel" data-index="2">
+              <div class="work-visual">
+                <span class="work-num">03</span>
+              </div>
+              <div class="work-body">
+                <h3 class="work-title">Desain Konten &amp; Presentasi Visual</h3>
+                <div class="work-tools" aria-label="Perangkat yang digunakan">
+                  <span class="tool-badge tool-badge--canva" title="Canva"><i class="fa-solid fa-palette" aria-hidden="true"></i></span>
+                  <span class="tool-badge tool-badge--figma" title="Figma"><i class="fa-brands fa-figma" aria-hidden="true"></i></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-card work-card--peach" data-index="3">
+              <div class="work-visual">
+                <span class="work-num">04</span>
+              </div>
+              <div class="work-body">
+                <h3 class="work-title">Aplikasi Pencatatan Sederhana</h3>
+                <div class="work-tools" aria-label="Perangkat yang digunakan">
+                  <span class="tool-badge tool-badge--java" title="Java"><i class="fa-brands fa-java" aria-hidden="true"></i></span>
+                  <span class="tool-badge tool-badge--cpp" title="C++"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="work-card work-card--coral" data-index="4">
+              <div class="work-visual">
+                <span class="work-num">05</span>
+              </div>
+              <div class="work-body">
+                <h3 class="work-title">Antarmuka &amp; Prototipe Mobile</h3>
+                <div class="work-tools" aria-label="Perangkat yang digunakan">
+                  <span class="tool-badge tool-badge--figma" title="Figma"><i class="fa-brands fa-figma" aria-hidden="true"></i></span>
+                  <span class="tool-badge tool-badge--dart" title="Dart"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="slider-nav">
+            <button class="slider-btn" id="slider-prev" type="button" aria-label="Karya sebelumnya">
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Pilih slide karya"></div>
+            <button class="slider-btn" id="slider-next" type="button" aria-label="Karya berikutnya">
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing" id="contact">
+    <div class="closing-card">
+      <div class="closing-grid">
+        <div class="closing-col" style="--col-order: 0;">
+          <h3 class="closing-label">eksplorasi</h3>
+          <ul class="closing-links">
+            <li class="closing-row" style="--row-order: 0;"><a href="#about">Tentang Divia</a></li>
+            <li class="closing-row" style="--row-order: 1;"><a href="#skills">Tools &amp; Keahlian</a></li>
+            <li class="closing-row" style="--row-order: 2;"><a href="#projects">Pilihan Karya</a></li>
+            <li class="closing-row" style="--row-order: 3;"><a href="#home">Kembali ke Atas</a></li>
+          </ul>
+        </div>
+
+        <div class="closing-col" style="--col-order: 1;">
+          <h3 class="closing-label">studi &amp; domisili</h3>
+          <address class="closing-links closing-address">
+            <span class="closing-row" style="--row-order: 0;"><span>Universitas Pamulang</span></span>
+            <span class="closing-row" style="--row-order: 1;"><span>Sistem Informasi (S1)</span></span>
+            <span class="closing-row" style="--row-order: 2;"><span>Tangerang Selatan, Banten</span></span>
+          </address>
+        </div>
+
+        <div class="closing-col" style="--col-order: 2;">
+          <h3 class="closing-label">kontak</h3>
+          <ul class="closing-links">
+            <li class="closing-row" style="--row-order: 0;">
+              <button type="button" class="email-copy" id="copy-email-btn" title="Salin alamat email">
+                <span class="email-addr">divia.simanjuntak@email.com</span>
+                <span class="email-done" aria-hidden="true">tersalin! siap berdiskusi</span>
+              </button>
+            </li>
+          </ul>
+          <ul class="social-row">
+            <li>
+              <a class="social-btn" href="#" data-coming-soon data-channel="Instagram" aria-label="Instagram Divia" style="--row-order: 0;">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="5.2" />
+                  <circle cx="12" cy="12" r="3.8" />
+                  <path class="social-dot" d="M16.9 7.1L16.9 7.2" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-btn" href="#" data-coming-soon data-channel="GitHub" aria-label="GitHub Divia" style="--row-order: 1;">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 2A10 10 0 0 0 8.84 21.49C9.34 21.58 9.52 21.27 9.52 21C9.52 20.77 9.51 20 9.51 19.16C7 19.61 6.35 18.39 6.15 17.82C6.04 17.54 5.55 16.65 5.12 16.41C4.77 16.22 4.27 15.75 5.11 15.74C5.9 15.73 6.46 16.47 6.65 16.78C7.55 18.29 9 17.87 9.56 17.61C9.65 16.96 9.91 16.52 10.2 16.27C7.98 16.02 5.65 15.16 5.65 11.34C5.65 10.25 6.04 9.35 6.68 8.65C6.58 8.4 6.23 7.37 6.78 6C6.78 6 7.62 5.73 9.52 7.02C10.32 6.8 11.17 6.69 12.02 6.69C12.87 6.69 13.72 6.8 14.52 7.02C16.42 5.72 17.26 6 17.26 6C17.81 7.37 17.46 8.4 17.36 8.65C18 9.35 18.39 10.24 18.39 11.34C18.39 15.17 16.05 16.02 13.83 16.27C14.19 16.58 14.5 17.18 14.5 18.12C14.5 19.46 14.49 20.54 14.49 20.88C14.49 21.15 14.67 21.47 15.18 21.36A10 10 0 0 0 12 2Z" fill="currentColor" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-btn" href="#" data-coming-soon data-channel="WhatsApp" aria-label="WhatsApp Divia" style="--row-order: 2;">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M17.5 6.5A7.8 7.8 0 0 0 12 4.2a7.8 7.8 0 0 0-6.8 11.7L4 20l4.4-1.2A7.8 7.8 0 0 0 12 19.8h0a7.8 7.8 0 0 0 7.8-7.8c0-2.1-.8-4-2.3-5.5z" />
+                  <path d="M9.5 9c.1 2.4 2.1 4.4 4.5 4.5.4 0 .8-.2 1-.5.2-.3.1-.7-.1-.8l-.8-.6c-.2-.2-.5-.1-.7.1l-.3.3c-.1.1-.3.1-.5 0-.9-.5-1.6-1.2-2.1-2.1-.1-.2-.1-.4 0-.5l.3-.3c.2-.2.3-.5.1-.7l-.6-.8c-.1-.2-.5-.3-.8-.1-.3.2-.5.6-.5 1z" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+          <span class="sr-only" role="status" id="copy-status"></span>
+        </div>
+      </div>
+
+      <div class="signoff-stage">
+        <div class="signoff-inner" id="signoff-inner">
+          <button type="button" class="signoff-btn" id="replay-wordmark" aria-label="Tulis ulang nama Divia">
+            <svg class="signoff-mark" viewBox="-3.65 -21.25 62.38 23.5" aria-hidden="true" focusable="false">
+              <g transform="skewX(-9)">
+                <path d="M0 -1C1.71 -1.4 1.71 -9.6 5.25 -10C3.05 -10 1.22 -7.8 1.22 -5C1.22 -2.2 3.05 0 5.25 0C7.44 0 9.27 -2.2 9.27 -5L9.52 -19L9.52 -3C9.52 -0.8 10.74 -1 12.44 -1L13.44 -1C14.91 -1.4 15.88 -6 16.13 -10L16.13 -3C16.13 -0.8 17.59 -1 19.54 -1L20.54 -1C22.01 -1.6 22.5 -6 22.5 -9.6C22.5 -6 23.72 0 25.91 0C28.35 0 29.82 -6 29.82 -9.6C30.3 -9 30.79 -8.8 31.52 -8.8M32.52 -1C33.99 -1.4 34.96 -6 35.21 -10L35.21 -3C35.21 -0.8 36.67 -1 38.62 -1L39.62 -1C41.33 -1.4 41.33 -9.6 44.87 -10C42.67 -10 40.84 -7.8 40.84 -5C40.84 -2.2 42.67 0 44.87 0C47.07 0 48.9 -2.2 48.9 -5L49.14 -10L49.14 -3C49.14 -0.8 50.36 -1 52.07 -1" data-draw style="--dur: 1.86s; --at: 1.05s;" />
+                <path d="M16.37 -15.2L16.49 -15.3" data-draw style="--dur: .28s; --at: 2.91s;" />
+                <path d="M35.45 -15.2L35.57 -15.3" data-draw style="--dur: .28s; --at: 3.07s;" />
+              </g>
+            </svg>
+          </button>
+
+          <div class="sticker" data-home-x="17.24" data-home-y="26.6" style="left: 17.24%; top: 26.6%; width: max(13.26cqw, 48px); --rot: 2.12deg; --depth: 1.19; --at: 1.43s; z-index: 3;">
+            <button type="button" class="sticker-btn" aria-label="Stiker hati. Geser atau gunakan tombol panah untuk memindahkannya. Tekan Escape untuk mengembalikan.">
+              <span class="sticker-drop">
+                <span class="sticker-body">
+                  <svg viewBox="-6 -6 132 132" aria-hidden="true" focusable="false">
+                    <defs>
+                      <clipPath id="clip-heart">
+                        <path d="M60 100C22 76 10 56 18 38C26 20 50 18 60 38C70 18 94 20 102 38C110 56 98 76 60 100Z" />
+                        <path d="M100 6Q100 20 114 20Q100 20 100 34Q100 20 86 20Q100 20 100 6Z" />
+                        <path d="M18 82Q18 92 28 92Q18 92 18 102Q18 92 8 92Q18 92 18 82Z" />
+                      </clipPath>
+                      <linearGradient id="gloss-heart" x1="0" x2="1" y1="0" y2="0">
+                        <stop offset=".35" stop-color="#fff" stop-opacity="0" />
+                        <stop offset=".5" stop-color="#fff" stop-opacity=".55" />
+                        <stop offset=".65" stop-color="#fff" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round">
+                      <path d="M60 100C22 76 10 56 18 38C26 20 50 18 60 38C70 18 94 20 102 38C110 56 98 76 60 100Z" />
+                      <path d="M100 6Q100 20 114 20Q100 20 100 34Q100 20 86 20Q100 20 100 6Z" />
+                      <path d="M18 82Q18 92 28 92Q18 92 18 102Q18 92 8 92Q18 92 18 82Z" />
+                    </g>
+                    <path d="M60 100C22 76 10 56 18 38C26 20 50 18 60 38C70 18 94 20 102 38C110 56 98 76 60 100Z" fill="#C97D94" />
+                    <path d="M30 42Q32 30 45 29" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" opacity=".9" />
+                    <path d="M100 6Q100 20 114 20Q100 20 100 34Q100 20 86 20Q100 20 100 6Z" fill="#FFF9F7" />
+                    <path d="M18 82Q18 92 28 92Q18 92 18 102Q18 92 8 92Q18 92 18 82Z" fill="#FFF9F7" />
+                    <g clip-path="url(#clip-heart)">
+                      <g transform="rotate(20 60 60)">
+                        <rect class="sticker-gloss" x="-30" y="-30" width="180" height="180" fill="url(#gloss-heart)" />
+                      </g>
+                    </g>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <span class="sticker-ring" aria-hidden="true"></span>
+          </div>
+
+          <div class="sticker" data-home-x="33.08" data-home-y="-1.06" style="left: 33.08%; top: -1.06%; width: max(12.17cqw, 46px); --rot: 9.1deg; --depth: 1.11; --at: 1.79s; z-index: 4;">
+            <button type="button" class="sticker-btn" aria-label="Stiker yay. Geser atau gunakan tombol panah untuk memindahkannya. Tekan Escape untuk mengembalikan.">
+              <span class="sticker-drop">
+                <span class="sticker-body">
+                  <svg viewBox="-6 -6 132 132" aria-hidden="true" focusable="false">
+                    <defs>
+                      <clipPath id="clip-burst">
+                        <path d="M60 2.99L69.33 22.13L85.43 11.54L85.86 30.81L107.31 27.34L96.47 46.17L118.69 52.87L98.72 64.7L107.47 78L92.1 82.15L93.16 97.43L78.12 94.53L72.25 109.69L60 99L46.07 116.5L41.88 94.53L27.59 96.59L27.9 82.15L10.15 78.91L21.28 64.7L9.8 53.9L23.53 46.17L13.2 27.69L34.14 30.81L32.46 7.52L50.67 22.13Z" />
+                      </clipPath>
+                      <linearGradient id="gloss-burst" x1="0" x2="1" y1="0" y2="0">
+                        <stop offset=".35" stop-color="#fff" stop-opacity="0" />
+                        <stop offset=".5" stop-color="#fff" stop-opacity=".55" />
+                        <stop offset=".65" stop-color="#fff" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round">
+                      <path d="M60 2.99L69.33 22.13L85.43 11.54L85.86 30.81L107.31 27.34L96.47 46.17L118.69 52.87L98.72 64.7L107.47 78L92.1 82.15L93.16 97.43L78.12 94.53L72.25 109.69L60 99L46.07 116.5L41.88 94.53L27.59 96.59L27.9 82.15L10.15 78.91L21.28 64.7L9.8 53.9L23.53 46.17L13.2 27.69L34.14 30.81L32.46 7.52L50.67 22.13Z" />
+                    </g>
+                    <path d="M60 2.99L69.33 22.13L85.43 11.54L85.86 30.81L107.31 27.34L96.47 46.17L118.69 52.87L98.72 64.7L107.47 78L92.1 82.15L93.16 97.43L78.12 94.53L72.25 109.69L60 99L46.07 116.5L41.88 94.53L27.59 96.59L27.9 82.15L10.15 78.91L21.28 64.7L9.8 53.9L23.53 46.17L13.2 27.69L34.14 30.81L32.46 7.52L50.67 22.13Z" fill="#E8A0B5" />
+                    <path d="M60 13.55L67.9 27.96L80.72 20.52L81.88 35.3L98.55 33.39L90.86 48.3L107.82 54.19L92.76 63.98L98.68 74.67L87.16 78.75L87.02 90.5L75.34 89.22L69.98 100.49L60 93L48.65 106.04L44.66 89.22L33.59 89.81L32.84 78.75L19.38 75.41L27.24 63.98L19.1 55.03L29.14 48.3L21.86 33.68L38.12 35.3L37.56 17.24L52.1 27.96Z" fill="#FCE4EC" />
+                    <g transform="translate(31.24 67.86) scale(1.31)">
+                      <path d="M0 -1C1.46 -1.6 1.95 -6 2.2 -9.6L2.2 -3.6C2.2 -1 3.66 0 5.61 0C7.56 0 9.03 -1.4 9.27 -4L9.27 -9.8L9.27 4.4C9.27 9 6.83 9.6 5.12 9.6C2.44 9.6 1.71 7.6 3.42 6C5.61 4 9.03 1.6 11.71 -1L12.71 -1C14.42 -1.4 14.42 -9.6 17.96 -10C15.76 -10 13.93 -7.8 13.93 -5C13.93 -2.2 15.76 0 17.96 0C20.15 0 21.98 -2.2 21.98 -5L22.23 -10L22.23 -3C22.23 -0.8 23.45 -1 25.16 -1L26.16 -1C27.62 -1.6 28.11 -6 28.35 -9.6L28.35 -3.6C28.35 -1 29.82 0 31.77 0C33.72 0 35.18 -1.4 35.43 -4L35.43 -9.8L35.43 4.4C35.43 9 32.99 9.6 31.28 9.6C28.6 9.6 27.86 7.6 29.57 6C31.77 4 35.18 1.6 37.87 -1L41.31 -16L41.31 -4.4M41.31 -0.6L41.43 -0.7" fill="none" stroke="#3D3035" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+                    </g>
+                    <g clip-path="url(#clip-burst)">
+                      <g transform="rotate(20 60 60)">
+                        <rect class="sticker-gloss" x="-30" y="-30" width="180" height="180" fill="url(#gloss-burst)" />
+                      </g>
+                    </g>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <span class="sticker-ring" aria-hidden="true"></span>
+          </div>
+
+          <div class="sticker" data-home-x="41.67" data-home-y="55.96" style="left: 41.67%; top: 55.96%; width: max(10.82cqw, 44px); --rot: 16.7deg; --depth: 0.45; --at: 1.98s; z-index: 5;">
+            <button type="button" class="sticker-btn" aria-label="Stiker senyum. Geser atau gunakan tombol panah untuk memindahkannya. Tekan Escape untuk mengembalikan.">
+              <span class="sticker-drop">
+                <span class="sticker-body">
+                  <svg viewBox="-6 -6 132 132" aria-hidden="true" focusable="false">
+                    <defs>
+                      <clipPath id="clip-smile">
+                        <circle cx="60" cy="60" r="50" />
+                      </clipPath>
+                      <linearGradient id="gloss-smile" x1="0" x2="1" y1="0" y2="0">
+                        <stop offset=".35" stop-color="#fff" stop-opacity="0" />
+                        <stop offset=".5" stop-color="#fff" stop-opacity=".55" />
+                        <stop offset=".65" stop-color="#fff" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round">
+                      <circle cx="60" cy="60" r="50" />
+                    </g>
+                    <circle cx="60" cy="60" r="50" fill="#F8C8DC" />
+                    <circle cx="60" cy="60" r="40" fill="none" stroke="#fff" stroke-width="3" opacity=".9" />
+                    <ellipse cx="46" cy="50" rx="4" ry="7.5" fill="#3D3035" />
+                    <ellipse cx="74" cy="50" rx="4" ry="7.5" fill="#3D3035" />
+                    <circle cx="36" cy="60" r="5.5" fill="#E8A0B5" opacity=".7" />
+                    <circle cx="84" cy="60" r="5.5" fill="#E8A0B5" opacity=".7" />
+                    <path d="M42 66Q60 84 78 66" fill="none" stroke="#3D3035" stroke-width="4.5" stroke-linecap="round" />
+                    <g clip-path="url(#clip-smile)">
+                      <g transform="rotate(20 60 60)">
+                        <rect class="sticker-gloss" x="-30" y="-30" width="180" height="180" fill="url(#gloss-smile)" />
+                      </g>
+                    </g>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <span class="sticker-ring" aria-hidden="true"></span>
+          </div>
+
+          <div class="sticker" data-home-x="57.46" data-home-y="30.43" style="left: 57.46%; top: 30.43%; width: max(13.93cqw, 48px); --rot: 15.3deg; --depth: 0.98; --at: 2.32s; z-index: 6;">
+            <button type="button" class="sticker-btn" aria-label="Stiker bunga. Geser atau gunakan tombol panah untuk memindahkannya. Tekan Escape untuk mengembalikan.">
+              <span class="sticker-drop">
+                <span class="sticker-body">
+                  <svg viewBox="-6 -6 132 132" aria-hidden="true" focusable="false">
+                    <defs>
+                      <clipPath id="clip-flower">
+                        <g>
+                          <ellipse cx="60" cy="31" rx="13" ry="22" />
+                          <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(40 60 60)" />
+                          <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(80 60 60)" />
+                          <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(120 60 60)" />
+                          <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(160 60 60)" />
+                          <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(200 60 60)" />
+                          <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(240 60 60)" />
+                          <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(280 60 60)" />
+                          <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(320 60 60)" />
+                        </g>
+                      </clipPath>
+                      <linearGradient id="gloss-flower" x1="0" x2="1" y1="0" y2="0">
+                        <stop offset=".35" stop-color="#fff" stop-opacity="0" />
+                        <stop offset=".5" stop-color="#fff" stop-opacity=".55" />
+                        <stop offset=".65" stop-color="#fff" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round">
+                      <ellipse cx="60" cy="31" rx="13" ry="22" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(40 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(80 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(120 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(160 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(200 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(240 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(280 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(320 60 60)" />
+                    </g>
+                    <g fill="#FFF9F7">
+                      <ellipse cx="60" cy="31" rx="13" ry="22" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(40 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(80 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(120 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(160 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(200 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(240 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(280 60 60)" />
+                      <ellipse cx="60" cy="31" rx="13" ry="22" transform="rotate(320 60 60)" />
+                    </g>
+                    <circle cx="60" cy="60" r="19" fill="#D98CA3" />
+                    <circle cx="53.5" cy="57" r="2.6" fill="#3D3035" />
+                    <circle cx="66.5" cy="57" r="2.6" fill="#3D3035" />
+                    <path d="M53 65Q60 71 67 65" fill="none" stroke="#3D3035" stroke-width="3" stroke-linecap="round" />
+                    <g clip-path="url(#clip-flower)">
+                      <g transform="rotate(20 60 60)">
+                        <rect class="sticker-gloss" x="-30" y="-30" width="180" height="180" fill="url(#gloss-flower)" />
+                      </g>
+                    </g>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <span class="sticker-ring" aria-hidden="true"></span>
+          </div>
+
+          <div class="sticker" data-home-x="69.54" data-home-y="38.09" style="left: 69.54%; top: 38.09%; width: max(10.42cqw, 44px); --rot: -10.78deg; --depth: 0.44; --at: 2.58s; z-index: 7;">
+            <button type="button" class="sticker-btn" aria-label="Stiker halo. Geser atau gunakan tombol panah untuk memindahkannya. Tekan Escape untuk mengembalikan.">
+              <span class="sticker-drop">
+                <span class="sticker-body">
+                  <svg viewBox="-6 -6 132 132" aria-hidden="true" focusable="false">
+                    <defs>
+                      <clipPath id="clip-chat">
+                        <path d="M24 22H96A14 14 0 0 1 110 36V70A14 14 0 0 1 96 84H56L34 102L38 84H24A14 14 0 0 1 10 70V36A14 14 0 0 1 24 22Z" />
+                      </clipPath>
+                      <linearGradient id="gloss-chat" x1="0" x2="1" y1="0" y2="0">
+                        <stop offset=".35" stop-color="#fff" stop-opacity="0" />
+                        <stop offset=".5" stop-color="#fff" stop-opacity=".55" />
+                        <stop offset=".65" stop-color="#fff" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round">
+                      <path d="M24 22H96A14 14 0 0 1 110 36V70A14 14 0 0 1 96 84H56L34 102L38 84H24A14 14 0 0 1 10 70V36A14 14 0 0 1 24 22Z" />
+                    </g>
+                    <path d="M24 22H96A14 14 0 0 1 110 36V70A14 14 0 0 1 96 84H56L34 102L38 84H24A14 14 0 0 1 10 70V36A14 14 0 0 1 24 22Z" fill="#FCE4EC" />
+                    <g transform="translate(24.45 65.91) scale(1.36)">
+                      <path d="M0 -1C3.42 -3 7.56 -12 7.32 -16.4C7.08 -19.8 2.2 -20 2.2 -16.4L2.2 -1L2.2 -5.6C3.17 -8.6 4.88 -10 6.83 -10C8.78 -10 9.52 -8.8 9.52 -7L9.52 -3C9.52 -0.8 10.74 -1 12.2 -1L13.2 -1C14.91 -1.4 14.91 -9.6 18.45 -10C16.25 -10 14.42 -7.8 14.42 -5C14.42 -2.2 16.25 0 18.45 0C20.64 0 22.47 -2.2 22.47 -5L22.72 -10L22.72 -3C22.72 -0.8 23.94 -1 25.64 -1L26.64 -1C30.06 -3 34.21 -12 33.96 -16.4C33.72 -19.8 28.84 -20 28.84 -16.4L28.84 -3.2C28.84 -0.6 31.52 -1 34.45 -1L35.45 -1C37.16 -1.4 37.16 -9.6 40.7 -10C38.5 -10 36.67 -7.8 36.67 -5C36.67 -2.2 38.5 0 40.7 0C42.89 0 44.72 -2.2 44.72 -5C44.72 -7.8 42.89 -10 40.7 -10C42.77 -10 44.48 -9.2 46.43 -9M49.87 -16L49.87 -4.4M49.87 -0.6L49.99 -0.7" fill="none" stroke="#3D3035" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </g>
+                    <g clip-path="url(#clip-chat)">
+                      <g transform="rotate(20 60 60)">
+                        <rect class="sticker-gloss" x="-30" y="-30" width="180" height="180" fill="url(#gloss-chat)" />
+                      </g>
+                    </g>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <span class="sticker-ring" aria-hidden="true"></span>
+          </div>
+
+          <div class="sticker" data-home-x="84.12" data-home-y="41.49" style="left: 84.12%; top: 41.49%; width: max(12.81cqw, 46px); --rot: -13.2deg; --depth: 0.76; --at: 2.88s; z-index: 8;">
+            <button type="button" class="sticker-btn" aria-label="Stiker bintang. Geser atau gunakan tombol panah untuk memindahkannya. Tekan Escape untuk mengembalikan.">
+              <span class="sticker-drop">
+                <span class="sticker-body">
+                  <svg viewBox="-6 -6 132 132" aria-hidden="true" focusable="false">
+                    <defs>
+                      <clipPath id="clip-star">
+                        <path d="M60 12Q60 60 108 60Q60 60 60 108Q60 60 12 60Q60 60 60 12Z" />
+                        <circle cx="22" cy="22" r="7" />
+                        <circle cx="98" cy="98" r="7" />
+                      </clipPath>
+                      <linearGradient id="gloss-star" x1="0" x2="1" y1="0" y2="0">
+                        <stop offset=".35" stop-color="#fff" stop-opacity="0" />
+                        <stop offset=".5" stop-color="#fff" stop-opacity=".55" />
+                        <stop offset=".65" stop-color="#fff" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round">
+                      <path d="M60 12Q60 60 108 60Q60 60 60 108Q60 60 12 60Q60 60 60 12Z" />
+                      <circle cx="22" cy="22" r="7" />
+                      <circle cx="98" cy="98" r="7" />
+                    </g>
+                    <path d="M60 12Q60 60 108 60Q60 60 60 108Q60 60 12 60Q60 60 60 12Z" fill="#F8C8DC" />
+                    <path d="M60 28Q60 60 92 60Q60 60 60 92Q60 60 28 60Q60 60 60 28Z" fill="#FFFFFF" opacity=".85" />
+                    <circle cx="22" cy="22" r="6" fill="#E8A0B5" />
+                    <circle cx="98" cy="98" r="6" fill="#E8A0B5" />
+                    <g clip-path="url(#clip-star)">
+                      <g transform="rotate(20 60 60)">
+                        <rect class="sticker-gloss" x="-30" y="-30" width="180" height="180" fill="url(#gloss-star)" />
+                      </g>
+                    </g>
+                  </svg>
+                </span>
+              </span>
+            </button>
+            <span class="sticker-ring" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
